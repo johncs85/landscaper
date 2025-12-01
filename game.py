@@ -13,3 +13,11 @@ print("Welcome to Landscaper!")
 print("You start with only your TEETH to cut grass.")
 print("Type 'work' to cut grass, 'buy' to upgrade, or 'status' to see your progress.\n")
 
+while True:
+    # WIN CONDITION
+    if tool == "students" and money >= 1000:
+        print("\n🎉 YOU WIN! 🎉")
+        print("Your team of students have earned $1000!")
+        break
+
+    action = input("\nWhat would you like to do? (work / buy / status / quit): ").lower()
