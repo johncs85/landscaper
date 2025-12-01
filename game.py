@@ -14,7 +14,7 @@ print("You start with only your TEETH to cut grass.")
 print("Type 'work' to cut grass, 'buy' to upgrade, or 'status' to see your progress.\n")
 
 while True:
-    # WIN CONDITION
+    # WIN Scenario
     if tool == "students" and money >= 1000:
         print("\n🎉 YOU WIN! 🎉")
         print("Your team of students have earned $1000!")
@@ -28,4 +28,18 @@ while True:
         money += earn
         print(f"You use your {tool} and earn ${earn}. You now have ${money}.")
     
+    # Lanscaper can buy tool
+    elif action == "buy":
+        earn, cost, next_tool = tools[tool]
+
+        if next_tool is None:
+            print("You already have the best team. No more upgrades.")
+            continue
+
+        if money >= cost:
+            money -= cost
+            tool = next_tool
+            print(f"You bought {tool}! You now have ${money}.")
+        else:
+            print(f"You need ${cost}, but only have ${money}. Keep working!")
     
