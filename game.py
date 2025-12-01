@@ -21,3 +21,11 @@ while True:
         break
 
     action = input("\nWhat would you like to do? (work / buy / status / quit): ").lower()
+
+    # Earn money with current tool
+    if action == "work":
+        earn = tools[tool][0]
+        money += earn
+        print(f"You use your {tool} and earn ${earn}. You now have ${money}.")
+    
+    
