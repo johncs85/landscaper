@@ -42,4 +42,16 @@ while True:
             print(f"You bought {tool}! You now have ${money}.")
         else:
             print(f"You need ${cost}, but only have ${money}. Keep working!")
-    
+
+    # show current status
+    elif action == "status":
+        print(f"Current tool: {tool}")
+        print(f"Money: ${money}")
+
+    # QUIT
+    elif action == "quit":
+        print("Thanks for playing!")
+        break
+
+    else:
+        print("Invalid command. Try again.")    
